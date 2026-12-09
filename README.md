@@ -37,7 +37,7 @@ https://oldales.github.io/it240-portfolio/
 - `index.html`: the page structure. It has the header, the 6 content sections and the footer.
 - `styles.css`: colors, fonts, the layout with flexbox, dark mode colors and the phone layout (`@media (max-width: 600px)`).
 - `script.js`: the projects array, the 5 JavaScript features and the project pages.
-- `images/`: my profile picture, one picture for each project and 5 pictures of my Rendever design steps.
+- `images/`: my profile picture, one picture for each project, 5 pictures of my Rendever design steps and 3 more pictures of Vera.
 - `README.md`: this file.
 
 ## What I learned

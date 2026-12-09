@@ -171,11 +171,31 @@ const projects = [
     details: [
       {
         heading: "What it is",
-        text: "Vera is an app for browsing movies and shows. It started as an open-source app called dx.bi, and I am changing it into my own version.",
-        image: "images/vera.png",
-        alt: "Vera app screen",
-        width: 800,
-        height: 500
+        text: "Vera is an app for browsing movies and shows. It started as an open-source app called dx.bi, and I am changing it into my own version."
+      },
+      {
+        heading: "Home page on a TV",
+        text: "On a TV you use a remote, so the menu is across the top and the buttons and pictures are big.",
+        image: "images/vera-tv-home.jpg",
+        alt: "Vera home page on a TV with a big movie picture, Play and More Info buttons and a Continue watching row",
+        width: 1200,
+        height: 675
+      },
+      {
+        heading: "Home page on a phone",
+        text: "On a phone you use your thumb, so the menu moves to the bottom and the movie picture is tall.",
+        image: "images/vera-phone-home.jpg",
+        alt: "Vera home page on a phone with a tall movie poster and a menu at the bottom",
+        width: 405,
+        height: 900
+      },
+      {
+        heading: "More of the phone version",
+        text: "You scroll down for more rows of movies and shows. The Profile tab has your settings.",
+        image: "images/vera-phone-screens.jpg",
+        alt: "Two Vera phone screens, rows of movie posters and the Profile menu",
+        width: 830,
+        height: 900
       },
       {
         heading: "How it is built",
