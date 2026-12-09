@@ -169,7 +169,7 @@ const projects = [
     description: "My own version of an open-source app for browsing movies and shows. It runs on computers, phones and TVs.",
     category: "Web",
     image: "images/vera.png",
-    skills: ["JavaScript", "Android app", "Git and GitHub"],
+    skills: ["JavaScript", "Android app", "Kotlin"],
     details: [
       {
         heading: "What it is",
@@ -201,7 +201,7 @@ const projects = [
       },
       {
         heading: "How it is built",
-        text: "Most of it is JavaScript, with Kotlin for Android and Swift for iPhone. It runs on Windows, Android phones, Android TV and iPhone, and I keep track of my changes with Git."
+        text: "Most of it is JavaScript, with Kotlin for Android. It runs on Windows, Android phones and Android TV, and I keep track of my changes with Git."
       }
     ]
   },
@@ -276,8 +276,7 @@ const projects = [
 const projectContainer = document.getElementById("project-container");
 
 // ---------- FR2 Projects from an array ----------
-// Event: none, it runs when the page loads
-// clears the old cards first then makes one card for each project in the list
+// Event: none, it runs when the page loads and clears the old cards first then makes one card for each project in the list
 function renderProjects(projectList) {
   projectContainer.textContent = "";
 
@@ -340,8 +339,7 @@ function renderProjects(projectList) {
 renderProjects(projects);
 
 // ---------- Extra: project pages ----------
-// Event: hashchange, it runs when the part after the # in the link changes
-// if its a project like #vera it hides the main page and shows that projects page
+// Event: hashchange, it runs when the part after the # in the link change if its a project like #vera it hides the main page and shows that projects page
 const projectPage = document.getElementById("project-page");
 const sections = document.querySelectorAll("section");
 
@@ -476,7 +474,7 @@ contactForm.addEventListener("submit", (event) => {
   const email = document.getElementById("email").value.trim();
   const message = messageBox.value.trim();
 
-  // clear the old messages first so they dont stay from the last try
+  // clear the old messages first so they don't stay from the last try
   nameError.textContent = "";
   emailError.textContent = "";
   messageError.textContent = "";
