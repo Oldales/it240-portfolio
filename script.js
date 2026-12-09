@@ -1,5 +1,7 @@
-// Project data: each object becomes one card on the page.
-// details is the extra text and pictures for the project's own page.
+// Olivier Charles, IT 240 final project
+
+// array of objects, each project turns into one card on the page
+// details is the extra text and pictures for that projects own page
 const projects = [
   {
     id: "rendever",
@@ -273,10 +275,9 @@ const projects = [
 
 const projectContainer = document.getElementById("project-container");
 
-// FR2 Projects built from an array
-// Event: none (runs when the page loads)
-// Clears the container, then builds one card for each project in the list.
-// FR5 Technical Skills button (event: click) is also built here, on each card.
+// ---------- FR2 Projects from an array ----------
+// Event: none, it runs when the page loads
+// clears the old cards first then makes one card for each project in the list
 function renderProjects(projectList) {
   projectContainer.textContent = "";
 
@@ -290,7 +291,7 @@ function renderProjects(projectList) {
     image.width = 400;
     image.height = 250;
 
-    // The title links to the project's own page, like #vera
+    // makes the title a link like #vera so it opens that projects page
     const title = document.createElement("h3");
     const titleLink = document.createElement("a");
     titleLink.textContent = project.title;
@@ -309,12 +310,13 @@ function renderProjects(projectList) {
     skillsButton.type = "button";
     skillsButton.textContent = "Technical Skills";
 
-    // FR5 Technical Skills button
+    // ---------- FR5 Technical Skills button ----------
     // Event: click
-    // Swaps the description for the skills line, and back on the next click.
+    // switches the description to my skills, click again and it switches back
     let showingSkills = false;
     skillsButton.addEventListener("click", () => {
       if (showingSkills === false) {
+        // join turns the skills array into one line of text
         description.textContent = "Technical Skills: " + project.skills.join(", ");
         skillsButton.textContent = "Description";
         showingSkills = true;
@@ -325,6 +327,7 @@ function renderProjects(projectList) {
       }
     });
 
+    // puts all the pieces in the card then puts the card on the page
     card.appendChild(image);
     card.appendChild(title);
     card.appendChild(tag);
@@ -336,14 +339,13 @@ function renderProjects(projectList) {
 
 renderProjects(projects);
 
-// Extra: project pages
-// Event: hashchange (runs when the part of the address after # changes)
-// Tapping a card changes the address to something like #vera. If it matches a
-// project id, the sections are hidden and that project's page is shown.
+// ---------- Extra: project pages ----------
+// Event: hashchange, it runs when the part after the # in the link changes
+// if its a project like #vera it hides the main page and shows that projects page
 const projectPage = document.getElementById("project-page");
 const sections = document.querySelectorAll("section");
 
-// Makes one element with text in it and adds it to the project page
+// makes one thing with text in it and puts it on the project page so i dont have to retype it
 function addToProjectPage(tagName, text) {
   const element = document.createElement(tagName);
   element.textContent = text;
@@ -351,6 +353,7 @@ function addToProjectPage(tagName, text) {
   return element;
 }
 
+// clears the last project then builds the page for this one
 function renderProjectPage(project) {
   projectPage.textContent = "";
 
@@ -365,7 +368,7 @@ function renderProjectPage(project) {
     addToProjectPage("h3", detail.heading);
     addToProjectPage("p", detail.text);
 
-    // Not every part has a picture
+    // some parts dont have a picture so i check first
     if (detail.image) {
       const picture = addToProjectPage("img", "");
       picture.src = detail.image;
@@ -380,7 +383,9 @@ function renderProjectPage(project) {
 }
 
 function showPage() {
+  // slice(1) cuts off the # so #vera turns into vera
   const id = location.hash.slice(1);
+  // find looks for the project with that id
   const project = projects.find((item) => item.id === id);
 
   if (project) {
@@ -389,7 +394,7 @@ function showPage() {
     projectPage.classList.remove("hidden");
     window.scrollTo(0, 0);
   } else if (projectPage.classList.contains("hidden") === false) {
-    // Leaving a project page: show the sections again and go to the right one
+    // its not a project so bring the main page back and go to the right section
     sections.forEach((section) => section.classList.remove("hidden"));
     projectPage.classList.add("hidden");
     const target = document.getElementById(id) || document.getElementById("projects");
@@ -398,14 +403,16 @@ function showPage() {
 }
 
 window.addEventListener("hashchange", showPage);
+// run it once at the start in case the link already has a project in it
 showPage();
 
-// Footer year
+// footer year, gets it from the date so i never have to change it
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// FR1 Dark mode toggle
+// ---------- FR1 Dark mode button ----------
 // Event: click
-// Adds or removes the dark class on body and changes the button text to match.
+// puts the dark class on the body or takes it off, then changes the button text
+// the css does the colors
 const darkModeButton = document.getElementById("dark-mode-button");
 
 darkModeButton.addEventListener("click", () => {
@@ -418,21 +425,24 @@ darkModeButton.addEventListener("click", () => {
   }
 });
 
-// FR3 Category filter buttons
+// ---------- FR3 Filter buttons ----------
 // Event: click
-// Shows only the projects in the clicked category and marks that button as active.
+// only shows the projects in the category you clicked
 const filterButtons = document.querySelectorAll(".filter-button");
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", (event) => {
+    // gets the category from data-category in the html
     const category = event.target.dataset.category;
 
     let list = projects;
     if (category !== "all") {
+      // filter keeps only the projects that match
       list = projects.filter((project) => project.category === category);
     }
     renderProjects(list);
 
+    // takes active off all the buttons then puts it on the one you clicked
     filterButtons.forEach((otherButton) => {
       otherButton.classList.remove("active");
     });
@@ -440,9 +450,9 @@ filterButtons.forEach((button) => {
   });
 });
 
-// FR4 Contact form validation and live counter
+// ---------- FR4 Contact form ----------
 // Events: submit and input
-// Checks each field when Send is pressed, and counts message characters as you type.
+// checks the boxes when you press Send and counts the characters as you type
 const contactForm = document.getElementById("contact-form");
 const nameError = document.getElementById("name-error");
 const emailError = document.getElementById("email-error");
@@ -451,24 +461,27 @@ const messageBox = document.getElementById("message");
 const counter = document.getElementById("counter");
 const thankYou = document.getElementById("thank-you");
 
-// Returns true when the email has an @ and at least one dot after it
+// true if theres an @ and a dot after it, -1 means it didnt find an @
 function isValidEmail(email) {
   const atIndex = email.indexOf("@");
   return atIndex !== -1 && email.lastIndexOf(".") > atIndex;
 }
 
 contactForm.addEventListener("submit", (event) => {
+  // stops the page from reloading when you press Send
   event.preventDefault();
 
+  // trim cuts the spaces off so a name thats only spaces counts as empty
   const name = document.getElementById("name").value.trim();
   const email = document.getElementById("email").value.trim();
   const message = messageBox.value.trim();
 
-  // Clear old messages before checking again
+  // clear the old messages first so they dont stay from the last try
   nameError.textContent = "";
   emailError.textContent = "";
   messageError.textContent = "";
 
+  // stays true unless one of the boxes is wrong
   let isValid = true;
 
   if (name === "") {
@@ -492,6 +505,7 @@ contactForm.addEventListener("submit", (event) => {
     isValid = false;
   }
 
+  // everything is good so hide the form and say thanks with their name
   if (isValid) {
     contactForm.classList.add("hidden");
     thankYou.textContent = `Thank you, ${name}! Your message was received.`;
@@ -499,6 +513,7 @@ contactForm.addEventListener("submit", (event) => {
   }
 });
 
+// runs every time you type and updates the counter
 messageBox.addEventListener("input", () => {
   counter.textContent = `${messageBox.value.length}/200`;
 });
