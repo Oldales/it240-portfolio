@@ -62,5 +62,5 @@ I worked alone, so there was no partner to split the work with. I put together t
 - Project pictures: screenshots of my own class work (IT 240 Assignments 4, 8 and 9, my IT 370 Tableau dashboard, my IT 230L MySQL query results and my IT 246 Packet Tracer network), the output of my CS 210 Java program, and screenshots of Vera (on a TV and a phone) and Veris.
 - Rendever pictures: my own designs from my internship, made in Canva with Rendever's logos and photos.
 - Vera is my own version of dx.bi, an open-source app (GPL-3.0 license).
-- AI tools: I used Claude Code (Anthropic) to help plan the page, write and check the HTML, CSS and JavaScript, make the project pictures, test the site at laptop and phone sizes, draft this README, write the code comments and explain how the code works to me.
+- AI tools: I used Claude Code (Anthropic) to help plan the page layout from a sketch I made, check my JavaScript, test the site at laptop and phone sizes, draft this README and help me better understand the parts of the JavaScript I had trouble with.
 - Other help: my class notes and the ITC 240 assignment handouts.
