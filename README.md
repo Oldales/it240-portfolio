@@ -44,7 +44,7 @@ https://oldales.github.io/it240-portfolio/
 
 ### Olivier Charles
 
-I learned that HTML is only the structure and CSS does all the looks, so I can change the whole design without touching the HTML. Flexbox with `flex-wrap` made the cards go from 3 in a row on a laptop to 1 on a phone with very little code. I learned that the DOM is the page as objects, so JavaScript can make new elements with `createElement` and put them on the page with `appendChild`. Events tie it all together: a click, a submit or typing runs a function. I also learned to use `textContent` instead of `innerHTML` so text from a user is never read as code.
+I learned that HTML is only the structure and CSS does all the looks, so I can change the whole design without touching the HTML. Flexbox with `flex-wrap` made the cards go from 3 in a row on a laptop to 1 on a phone with very little code. I learned that the DOM is the page turned into objects, and `document` is the main one, which the browser makes for me. With `document.createElement("h3")` I can make a new tag, save it in a variable and put it on the page with `appendChild`. Array methods like `forEach`, `filter` and `find` let me go through my list of projects without writing the same code again for each one. Events tie it all together: a click, a submit or typing runs a function, and I use `textContent` instead of `innerHTML` so text from a user is never read as code.
 
 ## A problem I solved
 
@@ -59,8 +59,8 @@ I worked alone, so there was no partner to split the work with. I put together t
 ## Credits
 
 - Profile picture (`images/profile.png`): my own photo.
-- Project pictures: screenshots of my own class work (IT 240 Assignments 4, 8 and 9, my IT 370 Tableau dashboard, my IT 230L MySQL query results and my IT 246 Packet Tracer network), the output of my CS 210 Java program, and screenshots of Vera and Veris.
+- Project pictures: screenshots of my own class work (IT 240 Assignments 4, 8 and 9, my IT 370 Tableau dashboard, my IT 230L MySQL query results and my IT 246 Packet Tracer network), the output of my CS 210 Java program, and screenshots of Vera (on a TV and a phone) and Veris.
 - Rendever pictures: my own designs from my internship, made in Canva with Rendever's logos and photos.
 - Vera is my own version of dx.bi, an open-source app (GPL-3.0 license).
-- AI tools: I used Claude Code (Anthropic) to help plan the page, write and check the HTML, CSS and JavaScript, make the project pictures, test the site at laptop and phone sizes, and draft this README.
+- AI tools: I used Claude Code (Anthropic) to help plan the page, write and check the HTML, CSS and JavaScript, make the project pictures, test the site at laptop and phone sizes, draft this README, write the code comments and explain how the code works to me.
 - Other help: my class notes and the ITC 240 assignment handouts.
