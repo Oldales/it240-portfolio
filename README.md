@@ -5,7 +5,7 @@ Students: Olivier Charles (no partner)  |  UMB emails: Olivier.Charles001@umb.ed
 
 ## About this project
 
-This is a one-page portfolio site about me. It is for a recruiter or manager who wants to see what I can do. It shows my projects from my IT classes, my skills, my classes so far and a contact form.
+This is a one-page portfolio site about me. It is for a recruiter or manager who wants to see what I can do. It shows projects from my classes, two of my own projects (Vera and Veris), my skills, my classes so far and a contact form.
 
 ## Live site
 
@@ -57,6 +57,7 @@ I worked alone, so there was no partner to split the work with. I put together t
 ## Credits
 
 - Profile picture (`images/profile.png`): my own photo.
-- Project pictures: screenshots of my own class work (IT 240 Assignments 4, 8 and 9, my IT 370 Tableau dashboard and my IT 230L MySQL query results).
+- Project pictures: screenshots of my own class work (IT 240 Assignments 4, 8 and 9, my IT 370 Tableau dashboard, my IT 230L MySQL query results and my IT 246 Packet Tracer network), the output of my CS 210 Java program, and screenshots of Vera and Veris.
+- Vera is my own version of dx.bi, an open-source app (GPL-3.0 license).
 - AI tools: I used Claude Code (Anthropic) to help plan the page, write and check the HTML, CSS and JavaScript, make the project pictures, test the site at laptop and phone sizes, and draft this README.
 - Other help: my class notes and the ITC 240 assignment handouts.

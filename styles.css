@@ -105,6 +105,10 @@ button:hover,
   color: #ffffff;
 }
 
+.active:hover {
+  background-color: #8f3522;
+}
+
 /* Project cards */
 .card-row {
   display: flex;
@@ -257,7 +261,7 @@ body.dark .error {
 
   th,
   td {
-    padding: 4px;
+    padding: 3px;
     font-size: 16px;
   }
 }

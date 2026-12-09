@@ -34,6 +34,34 @@ const projects = [
     category: "Data",
     image: "images/sql-queries.png",
     skills: ["MySQL", "SQL subqueries", "MySQL Workbench"]
+  },
+  {
+    title: "Vera",
+    description: "My own version of an open-source app for browsing movies and shows. It runs on computers, phones and TVs.",
+    category: "Web",
+    image: "images/vera.png",
+    skills: ["JavaScript", "Android app", "Git and GitHub"]
+  },
+  {
+    title: "Veris",
+    description: "A research app that collects news and market data, saves it in databases and shows how it connects.",
+    category: "Backend",
+    image: "images/veris.png",
+    skills: ["Python", "PostgreSQL", "Neo4j"]
+  },
+  {
+    title: "Subnet Network",
+    description: "A network for my networking class with one router, three switches and nine PCs split into two subnets.",
+    category: "Backend",
+    image: "images/network.png",
+    skills: ["Cisco Packet Tracer", "IP subnetting", "Routers and switches"]
+  },
+  {
+    title: "Percolation Simulator",
+    description: "A Java program that opens random squares in a grid until water can flow from top to bottom.",
+    category: "Backend",
+    image: "images/percolation.png",
+    skills: ["Java", "Union-find", "Simulation"]
   }
 ];
 
