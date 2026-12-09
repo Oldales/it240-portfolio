@@ -56,7 +56,7 @@ I worked alone, so there was no partner to split the work with. I put together t
 
 ## Credits
 
-- Profile picture (`images/profile.svg`): a simple drawing made for this site with Claude Code.
+- Profile picture (`images/profile.png`): my own photo.
 - Project pictures: screenshots of my own class work (IT 240 Assignments 4, 8 and 9, my IT 370 Tableau dashboard and my IT 230L MySQL query results).
 - AI tools: I used Claude Code (Anthropic) to help plan the page, write and check the HTML, CSS and JavaScript, make the project pictures, test the site at laptop and phone sizes, and draft this README.
 - Other help: my class notes and the ITC 240 assignment handouts.
