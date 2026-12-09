@@ -5,7 +5,7 @@ Students: Olivier Charles (no partner)  |  UMB emails: Olivier.Charles001@umb.ed
 
 ## About this project
 
-This is a one-page portfolio site about me. It is for a recruiter or manager who wants to see what I can do. It shows projects from my classes, two of my own projects (Vera and Veris), my skills, my classes so far and a contact form.
+This is a one-page portfolio site about me. It is for a recruiter or manager who wants to see what I can do. It shows projects from my classes, two of my own projects (Vera and Veris), my skills, my work and classes so far and a contact form.
 
 ## Live site
 
