@@ -310,11 +310,14 @@ body.dark .error {
     padding: 0 8px;
   }
 
-  /* long words like documentation can break onto the next line so the table fits */
   th,
   td {
     padding: 2px;
     font-size: 16px;
+  }
+
+  /* long words like documentation can break onto the next line so the table fits */
+  td:last-child {
     overflow-wrap: anywhere;
   }
 }
