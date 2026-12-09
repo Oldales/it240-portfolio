@@ -1,67 +1,253 @@
-// Project data: each object becomes one card on the page
+// Project data: each object becomes one card on the page.
+// details is the extra text and pictures for the project's own page.
 const projects = [
   {
+    id: "rendever",
+    title: "Rendever Brochure",
+    description: "A brochure I designed during my internship at Rendever, a virtual reality company for older adults.",
+    category: "Design",
+    image: "images/rendever.png",
+    skills: ["Canva", "Page layout", "Brand colors and fonts"],
+    details: [
+      {
+        heading: "Step 1: First draft",
+        text: "I started with a flyer that shows people how to set up their headset and tablet. All three steps were there, but the text was too small, the black Wi-Fi logo did not match and part of the title was hard to read.",
+        image: "images/rendever-1.png",
+        alt: "First draft of the flyer with small text and a black Wi-Fi logo",
+        width: 499,
+        height: 647
+      },
+      {
+        heading: "Step 2: Fixing the flyer",
+        text: "I made the title and pictures bigger, put every step in its own bubble and changed the Wi-Fi logo to match the Rendever colors. I was still working on it here, so the title for step 2 is missing.",
+        image: "images/rendever-2.png",
+        alt: "Second version of the flyer with a bigger title and a new Wi-Fi icon",
+        width: 677,
+        height: 875
+      },
+      {
+        heading: "Step 3: A cleaner look",
+        text: "Next I made a page about the help desk. I used a white background with a wave at the top and one big photo, so it was easier to read.",
+        image: "images/rendever-3.png",
+        alt: "Help desk page with a wave at the top and a photo of a person using a headset",
+        width: 677,
+        height: 563
+      },
+      {
+        heading: "Final version: the cover",
+        text: "I used that cleaner look for the final brochure, made for a senior living community called RiverSpring Living. This is the front and the back.",
+        image: "images/rendever-4.png",
+        alt: "Front and back cover of the final brochure",
+        width: 813,
+        height: 628
+      },
+      {
+        heading: "Final version: the inside",
+        text: "The inside tells families about the program. The study results are big numbers, and the things you can do in VR are short lists with photos.",
+        image: "images/rendever-5.png",
+        alt: "Inside pages of the final brochure",
+        width: 813,
+        height: 628
+      }
+    ]
+  },
+  {
+    id: "harbor-books",
     title: "Harbor Books Page",
     description: "A responsive page for a small bookstore. The cards sit in a row on a laptop and stack on a phone.",
     category: "Design",
     image: "images/harbor-books.png",
-    skills: ["HTML", "CSS Flexbox", "Media queries"]
+    skills: ["HTML", "CSS Flexbox", "Media queries"],
+    details: [
+      {
+        heading: "What it is",
+        text: "This is a home page for a made-up bookstore called Harbor Books. It has a top bar with links and four cards for new books, used books, kids and the book club.",
+        image: "images/harbor-books.png",
+        alt: "Harbor Books page with a top bar and four cards",
+        width: 800,
+        height: 500
+      },
+      {
+        heading: "How I made it",
+        text: "I used flexbox to put the name on the left, the links on the right and the cards in a row. A media query stacks the top bar when the screen is 600px wide or less, and the cards wrap when they run out of room."
+      }
+    ]
   },
   {
+    id: "study-planner",
     title: "Study Planner",
     description: "A planner that builds a list of study tasks from a JavaScript array and fades out the tasks that are done.",
     category: "Web",
     image: "images/study-planner.png",
-    skills: ["JavaScript functions", "Arrays of objects", "DOM createElement"]
+    skills: ["JavaScript functions", "Arrays of objects", "DOM createElement"],
+    details: [
+      {
+        heading: "What it is",
+        text: "This page lists study tasks with the class and the hours each one takes. Tasks that are done are faded and crossed out.",
+        image: "images/study-planner.png",
+        alt: "Study Planner page with a list of tasks",
+        width: 800,
+        height: 500
+      },
+      {
+        heading: "How I made it",
+        text: "The tasks are objects in an array. One function builds one list item, and another function clears the list and adds an item for every task. I also used map and filter to get the titles, the tasks that are left and the tasks that take 3 hours or more."
+      }
+    ]
   },
   {
+    id: "events-board",
     title: "Campus Events Board",
     description: "An events page with category filters, a details button on each card and a form to suggest a new event.",
     category: "Web",
     image: "images/events-board.png",
-    skills: ["JavaScript events", "Array filter", "Form validation"]
+    skills: ["JavaScript events", "Array filter", "Form validation"],
+    details: [
+      {
+        heading: "What it is",
+        text: "This page shows campus events as cards. You can filter them by Career, Social or Study, and the Details button on a card switches between the time and the place.",
+        image: "images/events-board.png",
+        alt: "Campus Events Board with filter buttons and event cards",
+        width: 800,
+        height: 500
+      },
+      {
+        heading: "How I made it",
+        text: "My class gave us the starter code for the cards, and I wrote the filter buttons and fixed a click bug. Clicking Details also saved the event by accident, because the click went through to the card. I fixed it with stopPropagation."
+      }
+    ]
   },
   {
+    id: "sales-dashboard",
     title: "Sales Dashboard",
     description: "A Tableau dashboard of store sales by sub-category and by month, with region and segment filters.",
     category: "Data",
     image: "images/dashboard.png",
-    skills: ["Tableau", "Dashboard filters", "Bar and line charts"]
+    skills: ["Tableau", "Dashboard filters", "Bar and line charts"],
+    details: [
+      {
+        heading: "What it is",
+        text: "This dashboard shows sales for a sample store. The bars show which products sell the most, and the lines show sales for each month.",
+        image: "images/dashboard.png",
+        alt: "Tableau dashboard with a bar chart and a line chart",
+        width: 800,
+        height: 500
+      },
+      {
+        heading: "What it shows",
+        text: "Phones and chairs sell the most, at about $330,000 each. The bar colors show profit, so you can see that tables sell well but lose money. The Region and Segment filters let you look at one part of the store."
+      }
+    ]
   },
   {
+    id: "sql-queries",
     title: "Guitar Shop SQL Queries",
     description: "SQL queries on a sample guitar shop database that answer questions with subqueries instead of joins.",
     category: "Data",
     image: "images/sql-queries.png",
-    skills: ["MySQL", "SQL subqueries", "MySQL Workbench"]
+    skills: ["MySQL", "SQL subqueries", "MySQL Workbench"],
+    details: [
+      {
+        heading: "What it is",
+        text: "These are queries on a sample database for a guitar shop. The picture is the result of one query, which finds every product that someone has ordered.",
+        image: "images/sql-queries.png",
+        alt: "Table of guitar shop products and prices",
+        width: 800,
+        height: 500
+      },
+      {
+        heading: "How I made it",
+        text: "I could not use joins, so I used a query inside another query. One finds products with a bigger discount than average, and another finds the newest order for each customer."
+      }
+    ]
   },
   {
+    id: "vera",
     title: "Vera",
     description: "My own version of an open-source app for browsing movies and shows. It runs on computers, phones and TVs.",
     category: "Web",
     image: "images/vera.png",
-    skills: ["JavaScript", "Android app", "Git and GitHub"]
+    skills: ["JavaScript", "Android app", "Git and GitHub"],
+    details: [
+      {
+        heading: "What it is",
+        text: "Vera is an app for browsing movies and shows. It started as an open-source app called dx.bi, and I am changing it into my own version.",
+        image: "images/vera.png",
+        alt: "Vera app screen",
+        width: 800,
+        height: 500
+      },
+      {
+        heading: "How it is built",
+        text: "Most of it is JavaScript, with Kotlin for Android and Swift for iPhone. It runs on Windows, Android phones, Android TV and iPhone, and I keep track of my changes with Git."
+      }
+    ]
   },
   {
+    id: "veris",
     title: "Veris",
     description: "A research app that collects news and market data, saves it in databases and shows how it connects.",
     category: "Backend",
     image: "images/veris.png",
-    skills: ["Python", "PostgreSQL", "Neo4j"]
+    skills: ["Python", "PostgreSQL", "Neo4j"],
+    details: [
+      {
+        heading: "What it is",
+        text: "Veris is my own research app. It collects news, company filings and market data so I can search it all in one place.",
+        image: "images/veris.png",
+        alt: "Veris dashboard with a map of connected dots",
+        width: 800,
+        height: 500
+      },
+      {
+        heading: "How it is built",
+        text: "It is written in Python. The articles are saved in PostgreSQL, and Neo4j saves how people, companies and policies connect. Each dot in the picture is one of those things. The dashboard is made with Streamlit."
+      }
+    ]
   },
   {
+    id: "subnet-network",
     title: "Subnet Network",
     description: "A network for my networking class with one router, three switches and nine PCs split into two subnets.",
     category: "Backend",
     image: "images/network.png",
-    skills: ["Cisco Packet Tracer", "IP subnetting", "Routers and switches"]
+    skills: ["Cisco Packet Tracer", "IP subnetting", "Routers and switches"],
+    details: [
+      {
+        heading: "What it is",
+        text: "This is a small network I built in Packet Tracer for my networking class. One router connects two groups of PCs, called LAN 1 and LAN 2.",
+        image: "images/network.png",
+        alt: "Network with one router, three switches and nine PCs",
+        width: 800,
+        height: 500
+      },
+      {
+        heading: "How it works",
+        text: "I split the 192.168.1.0 network into smaller /28 subnets, and each one has room for 14 devices. LAN 1 is 192.168.1.0/28 with 3 PCs, and LAN 2 is 192.168.1.16/28 with 6 PCs on two switches."
+      }
+    ]
   },
   {
+    id: "percolation",
     title: "Percolation Simulator",
     description: "A Java program that opens random squares in a grid until water can flow from top to bottom.",
     category: "Backend",
     image: "images/percolation.png",
-    skills: ["Java", "Union-find", "Simulation"]
+    skills: ["Java", "Union-find", "Simulation"],
+    details: [
+      {
+        heading: "What it is",
+        text: "This Java program starts with a 20 by 20 grid where every square is blocked. It opens random squares until there is a path from the top to the bottom.",
+        image: "images/percolation.png",
+        alt: "Grid of open and blocked squares",
+        width: 800,
+        height: 500
+      },
+      {
+        heading: "How it works",
+        text: "The program uses union-find, which is a fast way to check if two squares are connected. In the run in the picture, it took 256 open squares out of 400 before the water got through."
+      }
+    ]
   }
 ];
 
@@ -84,8 +270,13 @@ function renderProjects(projectList) {
     image.width = 400;
     image.height = 250;
 
+    // The title links to the project's own page, like #vera
     const title = document.createElement("h3");
-    title.textContent = project.title;
+    const titleLink = document.createElement("a");
+    titleLink.textContent = project.title;
+    titleLink.href = "#" + project.id;
+    titleLink.classList.add("card-link");
+    title.appendChild(titleLink);
 
     const tag = document.createElement("span");
     tag.textContent = project.category;
@@ -124,6 +315,70 @@ function renderProjects(projectList) {
 }
 
 renderProjects(projects);
+
+// Extra: project pages
+// Event: hashchange (runs when the part of the address after # changes)
+// Tapping a card changes the address to something like #vera. If it matches a
+// project id, the sections are hidden and that project's page is shown.
+const projectPage = document.getElementById("project-page");
+const sections = document.querySelectorAll("section");
+
+// Makes one element with text in it and adds it to the project page
+function addToProjectPage(tagName, text) {
+  const element = document.createElement(tagName);
+  element.textContent = text;
+  projectPage.appendChild(element);
+  return element;
+}
+
+function renderProjectPage(project) {
+  projectPage.textContent = "";
+
+  const backLink = addToProjectPage("a", "Back to projects");
+  backLink.href = "#projects";
+  backLink.classList.add("button-link");
+
+  addToProjectPage("h2", project.title);
+  addToProjectPage("p", project.description);
+
+  project.details.forEach((detail) => {
+    addToProjectPage("h3", detail.heading);
+    addToProjectPage("p", detail.text);
+
+    // Not every part has a picture
+    if (detail.image) {
+      const picture = addToProjectPage("img", "");
+      picture.src = detail.image;
+      picture.alt = detail.alt;
+      picture.width = detail.width;
+      picture.height = detail.height;
+    }
+  });
+
+  addToProjectPage("h3", "Technical skills");
+  addToProjectPage("p", project.skills.join(", "));
+}
+
+function showPage() {
+  const id = location.hash.slice(1);
+  const project = projects.find((item) => item.id === id);
+
+  if (project) {
+    renderProjectPage(project);
+    sections.forEach((section) => section.classList.add("hidden"));
+    projectPage.classList.remove("hidden");
+    window.scrollTo(0, 0);
+  } else if (projectPage.classList.contains("hidden") === false) {
+    // Leaving a project page: show the sections again and go to the right one
+    sections.forEach((section) => section.classList.remove("hidden"));
+    projectPage.classList.add("hidden");
+    const target = document.getElementById(id) || document.getElementById("projects");
+    target.scrollIntoView();
+  }
+}
+
+window.addEventListener("hashchange", showPage);
+showPage();
 
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();

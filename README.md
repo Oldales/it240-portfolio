@@ -5,7 +5,7 @@ Students: Olivier Charles (no partner)  |  UMB emails: Olivier.Charles001@umb.ed
 
 ## About this project
 
-This is a one-page portfolio site about me. It is for a recruiter or manager who wants to see what I can do. It shows projects from my classes, two of my own projects (Vera and Veris), my skills, my work and classes so far and a contact form.
+This is a one-page portfolio site about me. It is for a recruiter or manager who wants to see what I can do. It shows projects from my classes, a brochure from my internship, two of my own projects (Vera and Veris), my skills, my work and classes so far and a contact form.
 
 ## Live site
 
@@ -23,6 +23,8 @@ https://oldales.github.io/it240-portfolio/
 
 **Technical Skills button (FR5).** Event: click. Each card has its own `showingSkills` variable that starts as false. Clicking swaps the text between the description and the skills list made with `join(", ")`, and the card size does not change.
 
+**Project pages (extra).** Event: hashchange. Each card links to an address like `#vera`. When the address changes, the code uses `find` to look for a project with that id, hides the sections and shows more text and pictures about that project. It is all still one HTML page.
+
 ## How to run it
 
 1. Download or copy the `portfolio` folder.
@@ -34,8 +36,8 @@ https://oldales.github.io/it240-portfolio/
 
 - `index.html`: the page structure. It has the header, the 6 content sections and the footer.
 - `styles.css`: colors, fonts, the layout with flexbox, dark mode colors and the phone layout (`@media (max-width: 600px)`).
-- `script.js`: the projects array and the 5 JavaScript features.
-- `images/`: my profile picture and one picture for each project.
+- `script.js`: the projects array, the 5 JavaScript features and the project pages.
+- `images/`: my profile picture, one picture for each project and 5 pictures of my Rendever design steps.
 - `README.md`: this file.
 
 ## What I learned
@@ -58,6 +60,7 @@ I worked alone, so there was no partner to split the work with. I put together t
 
 - Profile picture (`images/profile.png`): my own photo.
 - Project pictures: screenshots of my own class work (IT 240 Assignments 4, 8 and 9, my IT 370 Tableau dashboard, my IT 230L MySQL query results and my IT 246 Packet Tracer network), the output of my CS 210 Java program, and screenshots of Vera and Veris.
+- Rendever pictures: my own designs from my internship, made in Canva with Rendever's logos and photos.
 - Vera is my own version of dx.bi, an open-source app (GPL-3.0 license).
 - AI tools: I used Claude Code (Anthropic) to help plan the page, write and check the HTML, CSS and JavaScript, make the project pictures, test the site at laptop and phone sizes, and draft this README.
 - Other help: my class notes and the ITC 240 assignment handouts.
